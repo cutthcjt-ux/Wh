@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>王浩 | 自我介绍</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+      background-color: #f5f5f7;
+      color: #1d1d1f;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 120px 20px 80px;
+      background: linear-gradient(180deg, #ffffff, #f5f5f7);
+      animation: fadeIn 1.2s ease;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      color: #6e6e73;
+    }
+
+    section {
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 0 20px;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 1.2s forwards;
+    }
+
+    section:nth-of-type(1) { animation-delay: 0.3s; }
+    section:nth-of-type(2) { animation-delay: 0.6s; }
+    section:nth-of-type(3) { animation-delay: 0.9s; }
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #515154;
+    }
+
+    .divider {
+      width: 80px;
+      height: 2px;
+      background-color: #0071e3;
+      margin: 30px auto;
+      border-radius: 2px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: #6e6e73;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #0071e3;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      section {
+        margin: 40px auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>王浩</h1>
+    <p>大二学生 · 机械制造专业</p>
+  </header>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2>关于我</h2>
+    <p>你好，我是王浩，一名热爱机械制造的大二学生。我喜欢动手实践，探索设计与创新如何让机械更高效、更智能。在学习中，我注重理论与实践结合，努力提升自己的专业能力与创新思维。</p>
+  </section>
+
+  <section>
+    <h2>兴趣与目标</h2>
+    <p>我对机械自动化和人工智能的结合非常感兴趣，未来希望参与智能制造或机器人方向的研究与开发。同时，我也在持续提升英语水平和沟通能力，希望未来能有机会参与国际项目。</p>
+  </section>
+
+  <section>
+    <h2>联系方式</h2>
+    <p> 邮箱：<a href="mailto:3020651814@qq.com">3020651814@qq.com</a><br>
+        微信：18738388503</p>
+  </section>
+
+  <footer>
+    <p> 2025 王浩 | Designed in Apple Style</p>
+  </footer>
+
+</body>
+</html>
